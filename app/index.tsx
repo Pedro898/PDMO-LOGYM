@@ -46,8 +46,8 @@ export default function App() {
 
       {/* Imagem exibida no topo */}
       <Image
-  source={require("../assets/images/copa.jpg")}
-  style={styles.imagem}
+      source={require("../assets/images/copinhalinda.webp")}
+      style={styles.imagem}
        />
 
       {/* Título principal */}
